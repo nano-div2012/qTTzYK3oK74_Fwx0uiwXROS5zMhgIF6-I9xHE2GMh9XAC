@@ -1,6 +1,9 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "Zip Test",
+  "packageName": "com.web2apk.ziptestueaq",
+  "orientation": "landscape",
+  "permissions": [
+    "vibrate",
+    "wake_lock"
+  ]
 }
